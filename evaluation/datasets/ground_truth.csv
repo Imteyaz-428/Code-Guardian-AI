@@ -1,0 +1,10 @@
+file_path,function_name,expected_label
+vuln_samples.py,hardcoded_secret,HIGH
+vuln_samples.py,sql_concat,CRITICAL
+vuln_samples.py,complex_function,MEDIUM
+vuln_samples.py,unused_vars,LOW
+vuln_samples.py,missing_validation,CRITICAL
+vuln_samples.py,deeply_nested,MEDIUM
+safe_samples.py,safe_sql_query,LOW
+safe_samples.py,simple_helper,LOW
+safe_samples.py,well_structured_greet,LOW

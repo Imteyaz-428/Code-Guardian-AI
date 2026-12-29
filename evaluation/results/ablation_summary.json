@@ -1,0 +1,151 @@
+{
+  "repo_root": "/Users/imteyazalam/Desktop/Code-Guadian-AI/evaluation/datasets/test_repo",
+  "samples_evaluated": 9,
+  "samples_skipped": 0,
+  "static_weight": 0.6,
+  "gnn_available": true,
+  "gnn_note": "",
+  "models": {
+    "static_only": {
+      "accuracy": 0.7778,
+      "macro": {
+        "precision": 0.6667,
+        "recall": 0.625,
+        "f1": 0.6167
+      },
+      "weighted": {
+        "precision": 0.7407,
+        "recall": 0.7778,
+        "f1": 0.7259
+      },
+      "binary_safe_vs_risky": {
+        "accuracy": 0.7778,
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1": 0.75,
+        "roc_auc": 0.9
+      },
+      "classification_report": "              precision    recall  f1-score   support\n\n         LOW       0.67      1.00      0.80         4\n      MEDIUM       1.00      0.50      0.67         2\n        HIGH       0.00      0.00      0.00         1\n    CRITICAL       1.00      1.00      1.00         2\n\n    accuracy                           0.78         9\n   macro avg       0.67      0.62      0.62         9\nweighted avg       0.74      0.78      0.73         9\n",
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2
+        ]
+      ]
+    },
+    "gnn_only": {
+      "accuracy": 0.4444,
+      "macro": {
+        "precision": 0.1111,
+        "recall": 0.25,
+        "f1": 0.1538
+      },
+      "weighted": {
+        "precision": 0.1975,
+        "recall": 0.4444,
+        "f1": 0.2735
+      },
+      "binary_safe_vs_risky": {
+        "accuracy": 0.4444,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc": 0.45
+      },
+      "classification_report": "              precision    recall  f1-score   support\n\n         LOW       0.44      1.00      0.62         4\n      MEDIUM       0.00      0.00      0.00         2\n        HIGH       0.00      0.00      0.00         1\n    CRITICAL       0.00      0.00      0.00         2\n\n    accuracy                           0.44         9\n   macro avg       0.11      0.25      0.15         9\nweighted avg       0.20      0.44      0.27         9\n",
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "hybrid_fusion": {
+      "accuracy": 0.7778,
+      "macro": {
+        "precision": 0.6667,
+        "recall": 0.625,
+        "f1": 0.6167
+      },
+      "weighted": {
+        "precision": 0.7407,
+        "recall": 0.7778,
+        "f1": 0.7259
+      },
+      "binary_safe_vs_risky": {
+        "accuracy": 0.7778,
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1": 0.75,
+        "roc_auc": 0.8
+      },
+      "classification_report": "              precision    recall  f1-score   support\n\n         LOW       0.67      1.00      0.80         4\n      MEDIUM       1.00      0.50      0.67         2\n        HIGH       0.00      0.00      0.00         1\n    CRITICAL       1.00      1.00      1.00         2\n\n    accuracy                           0.78         9\n   macro avg       0.67      0.62      0.62         9\nweighted avg       0.74      0.78      0.73         9\n",
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2
+        ]
+      ]
+    }
+  }
+}
