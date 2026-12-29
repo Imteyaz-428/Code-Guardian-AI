@@ -23,3 +23,7 @@ dist/
 .vscode/
 
 EOF.env
+
+.DS_Store
+*.zip
+artifacts/baselines/
